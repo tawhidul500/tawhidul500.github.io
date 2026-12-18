@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tawhidul Islam — SQA Engineer · Web Developer · Automation &amp; AI Video Creator</title>
+<meta name="description" content="Portfolio of Tawhidul Islam, Dhaka-based SQA Engineer, Web Developer and Automation & AI Video Creator. QA testing, e-commerce development, industrial automation and animated video.">
+<meta property="og:title" content="Tawhidul Islam — Portfolio">
+<meta property="og:description" content="SQA Engineer · Web Developer · Automation & AI Video Creator — Dhaka, Bangladesh">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' fill='%2338bdf8' text-anchor='middle'%3ETI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070d18; --bg2:#0b1220; --card:#0f1a2e; --card2:#12233d;
+  --text:#e8eef7; --muted:#9db0c8; --line:rgba(148,184,230,.16);
+  --accent:#38bdf8; --accent2:#818cf8; --accent3:#34d399; --orange:#fb923c;
+  --radius:18px; --max:1140px;
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:rgba(56,189,248,.35)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#04121f;padding:10px 16px;border-radius:0 0 10px 0;font-weight:700;z-index:100}
+.skip:focus{left:0}
+/* background glow */
+.glow{position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+   radial-gradient(700px 420px at 12% -5%,rgba(56,189,248,.16),transparent 60%),
+   radial-gradient(700px 460px at 95% 8%,rgba(129,140,248,.14),transparent 60%),
+   radial-gradient(600px 500px at 50% 115%,rgba(52,211,153,.08),transparent 60%);}
+header,main,footer{position:relative;z-index:1}
+/* nav */
+header{position:sticky;top:0;backdrop-filter:blur(14px);background:rgba(7,13,24,.78);border-bottom:1px solid var(--line);z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:11px;color:var(--text);font-weight:800;letter-spacing:-.02em}
+.logo:hover{text-decoration:none}
+.logo-badge{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-weight:800;color:#04121f;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 6px 22px rgba(56,189,248,.35)}
+.logo small{display:block;font-weight:500;color:var(--muted);font-size:.72rem;letter-spacing:.02em}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{color:var(--muted);font-weight:600;font-size:.93rem}
+nav a:hover{color:var(--text);text-decoration:none}
+.nav-cta{border:1px solid var(--line);padding:8px 16px;border-radius:999px;color:var(--text)!important;background:rgba(56,189,248,.08)}
+.nav-cta:hover{border-color:var(--accent);background:rgba(56,189,248,.16)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 12px;cursor:pointer;font:inherit}
+/* hero */
+.hero{padding:86px 0 64px}
+.eyebrow{font-family:var(--mono);font-size:.82rem;color:var(--accent3);letter-spacing:.06em;text-transform:uppercase}
+.eyebrow::before{content:"● ";color:var(--accent3)}
+h1{font-size:clamp(2.5rem,6vw,4.3rem);line-height:1.06;letter-spacing:-.035em;margin:16px 0 8px}
+h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2) 60%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.roles{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted);font-weight:600}
+.roles b{color:var(--text);font-weight:700}
+.lede{max-width:720px;color:var(--muted);margin-top:20px;font-size:1.05rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:.96rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04121f;box-shadow:0 10px 30px rgba(56,189,248,.30)}
+.btn-ghost{border:1px solid var(--line);color:var(--text);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:52px}
+.stat{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.stat strong{display:block;font-size:1.65rem;letter-spacing:-.02em}
+.stat span{color:var(--muted);font-size:.87rem}
+/* sections */
+section{padding:72px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:12px}
+.sec-num{font-family:var(--mono);color:var(--accent);font-size:.9rem}
+h2{font-size:clamp(1.7rem,3.6vw,2.3rem);letter-spacing:-.025em}
+.sec-sub{color:var(--muted);max-width:700px;margin-bottom:34px}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:22px}
+.panel{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.panel p{color:var(--muted);margin-bottom:14px}
+.panel p:last-child{margin-bottom:0}
+.panel p b{color:var(--text)}
+.fact{list-style:none;display:grid;gap:14px}
+.fact li{display:flex;justify-content:space-between;gap:14px;border-bottom:1px dashed var(--line);padding-bottom:12px;font-size:.94rem}
+.fact li:last-child{border-bottom:none;padding-bottom:0}
+.fact span{color:var(--muted)}
+.fact b{text-align:right;font-weight:600}
+/* projects */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filter{background:rgba(255,255,255,.03);border:1px solid var(--line);color:var(--muted);padding:8px 18px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600;font-size:.9rem;transition:all .18s ease}
+.filter:hover{color:var(--text);border-color:var(--accent)}
+.filter.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#04121f;border-color:transparent}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project{background:linear-gradient(165deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:12px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
+.project:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.55);box-shadow:0 18px 42px rgba(0,0,0,.45)}
+.project.hide{display:none}
+.p-icon{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:1.45rem;background:rgba(56,189,248,.12);border:1px solid var(--line)}
+.p-tag{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.project h3{font-size:1.18rem;letter-spacing:-.015em}
+.project p{color:var(--muted);font-size:.94rem;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{font-size:.74rem;font-weight:600;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 10px;background:rgba(255,255,255,.03)}
+.p-link{font-weight:700;font-size:.92rem;display:inline-flex;gap:7px;align-items:center}
+.p-link .arr{transition:transform .18s ease}
+.p-link:hover{text-decoration:none}
+.p-link:hover .arr{transform:translateX(4px)}
+.p-note{color:var(--muted);font-size:.88rem;font-weight:600}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill{background:linear-gradient(160deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .22s ease,border-color .22s ease}
+.skill:hover{transform:translateY(-4px);border-color:rgba(129,140,248,.55)}
+.skill h3{font-size:1.05rem;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.skill ul{list-style:none;display:grid;gap:9px;color:var(--muted);font-size:.93rem}
+.skill li::before{content:"▸ ";color:var(--accent3);font-weight:700}
+/* services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{border:1px solid var(--line);border-radius:var(--radius);padding:30px;background:linear-gradient(165deg,var(--card2),var(--bg2));position:relative;overflow:hidden}
+.service::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3))}
+.service .num{font-family:var(--mono);color:var(--muted);font-size:.85rem}
+.service h3{margin:10px 0;font-size:1.22rem}
+.service p{color:var(--muted);font-size:.95rem;margin-bottom:16px}
+.service ul{list-style:none;display:grid;gap:8px;color:var(--muted);font-size:.92rem}
+.service li::before{content:"✓ ";color:var(--accent3);font-weight:800}
+/* contact */
+.contact{margin:72px 0 84px;text-align:center;background:linear-gradient(150deg,rgba(56,189,248,.13),rgba(129,140,248,.10) 55%,rgba(52,211,153,.10));border:1px solid var(--line);border-radius:26px;padding:58px 28px}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--muted);max-width:560px;margin:0 auto 30px}
+.contact-links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:.9rem}
+.foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.foot nav ul{gap:20px}
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+/* responsive */
+@media(max-width:920px){
+  .projects,.skills,.services{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .projects,.skills,.services{grid-template-columns:1fr}
+  .hero{padding:56px 0 44px}
+  section{padding-top:52px}
+  nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(7,13,24,.97);border-bottom:1px solid var(--line);padding:10px 22px 18px}
+  nav ul.open{display:flex}
+  nav ul li{padding:10px 0}
+  .menu-btn{display:block}
+  .nav-cta{display:inline-block}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="glow" aria-hidden="true"></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Tawhidul Islam — home">
+      <span class="logo-badge" aria-hidden="true">TI</span>
+      <span>Tawhidul Islam<small>@tawhidul500 · Dhaka, Bangladesh</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navList" aria-label="Toggle navigation menu">☰ Menu</button>
+    <nav aria-label="Primary">
+      <ul id="navList">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <div class="wrap hero" id="top">
+    <p class="eyebrow">Available for QA, web &amp; content projects</p>
+    <h1>Hi, I'm <span class="grad">Tawhidul Islam</span></h1>
+    <p class="roles"><b>SQA Engineer</b> · <b>Web Developer</b> · <b>Automation &amp; AI Video Creator</b></p>
+    <p class="lede">I test web products end-to-end, build websites and e-commerce stores, run an industrial
+      automation business, and create AI-powered YouTube channels and 2D animated videos — from Dhaka, Bangladesh,
+      for clients and audiences worldwide.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#projects">View my work ↓</a>
+      <a class="btn btn-ghost" href="https://github.com/tawhidul500" target="_blank" rel="noopener">GitHub @tawhidul500 ↗</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats" aria-label="Highlights">
+      <div class="stat reveal"><strong>59</strong><span>tools QA-tested on pdfconveter.com</span></div>
+      <div class="stat reveal"><strong>7</strong><span>industrial product categories in my store</span></div>
+      <div class="stat reveal"><strong>3</strong><span>hats: QA · development · video</span></div>
+      <div class="stat reveal"><strong>100%</strong><span>original content &amp; honest reporting</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="wrap" aria-labelledby="about-h">
+    <div class="sec-head"><span class="sec-num">01</span><h2 id="about-h">About me</h2></div>
+    <p class="sec-sub">One person, three crafts — quality, code and content.</p>
+    <div class="about-grid">
+      <div class="panel reveal">
+        <p>I'm an <b>SQA engineer</b> who tests web products end-to-end — functional flows, UI details and
+          regressions — and turns findings into clear, professional reports and bug trackers that teams can act on.</p>
+        <p>I also <b>build websites and e-commerce stores</b>, and run <b>Automation Ponno</b>, an industrial
+          automation business selling PLC, HMI, VFD, servo drives and more — so I understand products from the
+          test bench, the codebase and the customer's side of the counter.</p>
+        <p>Outside that, I create <b>AI and automation YouTube channels</b> and <b>2D animated videos</b> for a
+          US audience — scripting, animating and editing everything end-to-end.</p>
+      </div>
+      <div class="panel reveal">
+        <ul class="fact">
+          <li><span>Name</span><b>Tawhidul Islam</b></li>
+          <li><span>Location</span><b>Dhaka, Bangladesh</b></li>
+          <li><span>Focus</span><b>SQA · Web · Automation · Video</b></li>
+          <li><span>Business</span><b><a href="https://automationponno.rf.gd/" target="_blank" rel="noopener">Automation Ponno ↗</a></b></li>
+          <li><span>GitHub</span><b><a href="https://github.com/tawhidul500" target="_blank" rel="noopener">@tawhidul500 ↗</a></b></li>
+          <li><span>YouTube</span><b><a href="https://www.youtube.com/@AIMadeSimpleDailyTips" target="_blank" rel="noopener">AI Made Simple ↗</a></b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="wrap" aria-labelledby="projects-h">
+    <div class="sec-head"><span class="sec-num">02</span><h2 id="projects-h">Selected projects</h2></div>
+    <p class="sec-sub">Real work, shipped and tested — filter by craft.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter" data-filter="qa" aria-pressed="false">QA &amp; Testing</button>
+      <button class="filter" data-filter="web" aria-pressed="false">Web &amp; Commerce</button>
+      <button class="filter" data-filter="video" aria-pressed="false">Video &amp; Animation</button>
+      <button class="filter" data-filter="code" aria-pressed="false">Code</button>
+    </div>
+    <div class="projects" id="projectGrid">
+
+      <article class="project reveal" data-cat="qa">
+        <div class="p-icon" aria-hidden="true">🧪</div>
+        <p class="p-tag">SQA · Web Testing</p>
+        <h3>PDF Converter QA</h3>
+        <p>Senior SQA test of pdfconveter.com — all 59 conversion tools tested for function and UI, delivered as a
+          professional report with an Excel bug tracker and Jira-ready tickets.</p>
+        <div class="chips"><span class="chip">Functional testing</span><span class="chip">Bug reporting</span><span class="chip">Regression</span></div>
+        <a class="p-link" href="https://www.pdfconveter.com/" target="_blank" rel="noopener">Visit pdfconveter.com <span class="arr" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="project reveal" data-cat="web">
+        <div class="p-icon" aria-hidden="true">🏭</div>
+        <p class="p-tag">E-commerce · Industrial</p>
+        <h3>Automation Ponno</h3>
+        <p>WooCommerce store for industrial automation — PLC, HMI, VFD, servo drives, modules and programming
+          cables — with a custom redesign, category covers and WhatsApp call-for-price flow.</p>
+        <div class="chips"><span class="chip">WordPress</span><span class="chip">WooCommerce</span><span class="chip">Custom CSS/JS</span></div>
+        <a class="p-link" href="https://automationponno.rf.gd/" target="_blank" rel="noopener">Visit the store <span class="arr" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="project reveal" data-cat="video">
+        <div class="p-icon" aria-hidden="true">💡</div>
+        <p class="p-tag">YouTube · AI Tutorials</p>
+        <h3>AI Made Simple</h3>
+        <p>English YouTube channel teaching AI tools to a USA audience — researched scripts, animated demos,
+          scoreboard comparisons, Shorts, thumbnails and full channel branding.</p>
+        <div class="chips"><span class="chip">AI tools</span><span class="chip">Motion graphics</span><span class="chip">Shorts</span></div>
+        <a class="p-link" href="https://www.youtube.com/@AIMadeSimpleDailyTips" target="_blank" rel="noopener">Watch on YouTube <span class="arr" aria-hidden="true">→</span></a>
+      </article>
+
+      <article class="project reveal" data-cat="video">
+        <div class="p-icon" aria-hidden="true">📄</div>
+        <p class="p-tag">App Promo · Motion Graphics</p>
+        <h3>Document Scanner Promo</h3>
+        <p>Frame-accurate promo edit for a mobile scanning app — motion-graphic chapters, draw-signature animation,
+          clean Dynamic Island, silent thumbnail intro and original-size export.</p>
+        <div class="chips"><span class="chip">Video editing</span><span class="chip">SFX</span><span class="chip">App marketing</span></div>
+        <p class="p-note">Client-style deliverable</p>
+      </article>
+
+      <article class="project reveal" data-cat="code video">
+        <div class="p-icon" aria-hidden="true">🐱</div>
+        <p class="p-tag">HTML5 Game · Animation</p>
+        <h3>Cat Fill Sort</h3>
+        <p>Playable HTML5 water-sort game built from a custom level design — solver-verified deal, 36-pour animated
+          tutorial, bottle pour physics and a fill-up cat container.</p>
+        <div class="chips"><span class="chip">JavaScript</span><span class="chip">Game logic</span><span class="chip">2D animation</span></div>
+        <p class="p-note">Playable in-browser build</p>
+      </article>
+
+      <article class="project reveal" data-cat="code">
+        <div class="p-icon" aria-hidden="true">🐙</div>
+        <p class="p-tag">Open Source · GitHub</p>
+        <h3>GitHub Projects</h3>
+        <p>Public repositories including document-scanner, pdfconverter, bg-remover, qrcode-barcode and count-cam —
+          practical tools built and maintained in the open.</p>
+        <div class="chips"><span class="chip">document-scanner</span><span class="chip">pdfconverter</span><span class="chip">bg-remover</span><span class="chip">qrcode-barcode</span><span class="chip">count-cam</span></div>
+        <a class="p-link" href="https://github.com/tawhidul500" target="_blank" rel="noopener">Browse repositories <span class="arr" aria-hidden="true">→</span></a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="wrap" aria-labelledby="skills-h">
+    <div class="sec-head"><span class="sec-num">03</span><h2 id="skills-h">Skills</h2></div>
+    <p class="sec-sub">The toolbox behind the projects above.</p>
+    <div class="skills">
+      <div class="skill reveal"><h3>🧪 SQA &amp; Testing</h3>
+        <ul><li>Functional testing</li><li>UI / visual testing</li><li>Regression testing</li><li>Bug reporting &amp; trackers</li></ul></div>
+      <div class="skill reveal"><h3>🎨 Frontend</h3>
+        <ul><li>React</li><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li></ul></div>
+      <div class="skill reveal"><h3>⚙️ Backend</h3>
+        <ul><li>Node.js</li><li>REST APIs</li><li>PostgreSQL</li></ul></div>
+      <div class="skill reveal"><h3>🛒 CMS &amp; Commerce</h3>
+        <ul><li>WordPress</li><li>WooCommerce</li><li>Store redesign &amp; custom CSS/JS</li></ul></div>
+      <div class="skill reveal"><h3>🧰 Tools</h3>
+        <ul><li>Git &amp; GitHub</li><li>Figma</li><li>Browser-based testing</li></ul></div>
+      <div class="skill reveal"><h3>🎬 Video &amp; Animation</h3>
+        <ul><li>2D character animation</li><li>Motion graphics &amp; editing</li><li>AI video tools</li><li>YouTube production</li></ul></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="wrap" aria-labelledby="services-h">
+    <div class="sec-head"><span class="sec-num">04</span><h2 id="services-h">Services</h2></div>
+    <p class="sec-sub">Ways I can help your product or channel.</p>
+    <div class="services">
+      <div class="service reveal">
+        <p class="num">/ 01</p><h3>QA Testing</h3>
+        <p>End-to-end testing of websites and web tools, reported so your team can fix fast.</p>
+        <ul><li>Functional &amp; UI test passes</li><li>Professional report + bug tracker</li><li>Retest after fixes</li></ul>
+      </div>
+      <div class="service reveal">
+        <p class="num">/ 02</p><h3>Website &amp; E-commerce</h3>
+        <p>Business websites and online stores that look sharp and sell — built or redesigned.</p>
+        <ul><li>WordPress / WooCommerce stores</li><li>Custom design &amp; product pages</li><li>WhatsApp ordering flows</li></ul>
+      </div>
+      <div class="service reveal">
+        <p class="num">/ 03</p><h3>Automation &amp; AI Content</h3>
+        <p>Faceless YouTube channels and animated videos, produced end-to-end.</p>
+        <ul><li>AI tutorial channels &amp; Shorts</li><li>2D animated stories</li><li>App promo videos</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div class="wrap">
+    <section class="contact reveal" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Let's build something reliable</h2>
+      <p>Need a product tested, a store built, or a channel produced? Reach me through GitHub or my channels below.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="https://github.com/tawhidul500" target="_blank" rel="noopener">GitHub @tawhidul500 ↗</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@AIMadeSimpleDailyTips" target="_blank" rel="noopener">AI Made Simple on YouTube ↗</a>
+        <a class="btn btn-ghost" href="https://automationponno.rf.gd/" target="_blank" rel="noopener">Automation Ponno ↗</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>© <span id="year">2026</span> Tawhidul Islam · Dhaka, Bangladesh</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="https://github.com/tawhidul500" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  // year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // mobile menu
+  var btn = document.getElementById('menuBtn');
+  var list = document.getElementById('navList');
+  btn.addEventListener('click', function(){
+    var open = list.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  list.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ list.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
+  });
+
+  // project filter
+  var filters = document.querySelectorAll('.filter');
+  var cards = document.querySelectorAll('.project');
+  filters.forEach(function(f){
+    f.addEventListener('click', function(){
+      filters.forEach(function(x){ x.classList.remove('active'); x.setAttribute('aria-pressed','false'); });
+      f.classList.add('active'); f.setAttribute('aria-pressed','true');
+      var cat = f.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var cats = (card.getAttribute('data-cat') || '').split(' ');
+        var show = cat === 'all' || cats.indexOf(cat) !== -1;
+        card.classList.toggle('hide', !show);
+        if(show){ card.classList.add('in'); }
+      });
+    });
+  });
+
+  // reveal on scroll
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold: 0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
